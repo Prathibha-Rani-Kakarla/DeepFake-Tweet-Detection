@@ -1,0 +1,47 @@
+what is Artificial Intelligence?
+what is Machine learning?
+what is deep learning?
+------------------------------------------------------------------------------------
+what is a library?
+*it is a library-collection of pre-written codes,functions,or modules
+*libraries are mainly used for save-timings,improve effiecency and code reusability
+what is a module?
+module is a file that contains python code[functions,classes,or variables] that can be
+imported and used in other programs.
+*it helps organise code into smaller and reusable
+-----------------------------------------------------------------------------------
+numpy-Numerical python
+*Numerical calculations and scientific computing.
+
+pandas
+*data manipulation and analysis
+*essential for transformation of structured data
+
+Django
+web framework used to follow model view controller archi
+*mainly used to simplify the development process allowing developers to focus on
+creating innovative feature rich web applications
+
+scikit-learn
+*machine learning algorithms
+
+nltk-natural language tool kit
+
+matplotlib
+*used for interactive visualisation
+*visualising data in various forms such as line plots, scatter plots, bar charts,
+histograms and pie charts making complex data more understandable.
+
+keras
+*deep learning algorithms
+
+tensorflow
+*deep learning algorithms
+
+h5py
+*hdf5-hierarchical data format version-5 data in this format.
+
+protobuf-protocol buffers
+*used to efficently serialize structured data allowing it to be transmitted or stored
+in a compact binary format
+
